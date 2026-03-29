@@ -1,0 +1,149 @@
+.profile {
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.profile-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  
+  @media (max-width: 768px) {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+}
+
+.profile-avatar {
+  img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #667eea;
+  }
+}
+
+.profile-info {
+  flex: 1;
+  
+  h1 {
+    font-size: 28px;
+    color: #1f2937;
+    margin-bottom: 8px;
+  }
+}
+
+.profile-role {
+  color: #667eea;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.profile-email {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.edit-profile-btn {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  
+  &:hover {
+    background: #5a67d8;
+  }
+}
+
+.success-message {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.profile-form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  
+  h2 {
+    color: #1f2937;
+    margin-bottom: 25px;
+    font-size: 22px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 5px;
+    color: #374151;
+    font-weight: 500;
+  }
+}
+
+.profile-details {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  
+  h2 {
+    color: #1f2937;
+    margin-bottom: 25px;
+    font-size: 22px;
+  }
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #f3f4f6;
+  
+  &:last-child {
+    border-bottom: none;
+  }
+  
+  &.bio {
+    flex-direction: column;
+    align-items: flex-start;
+    
+    p {
+      margin-top: 10px;
+      color: #6b7280;
+      line-height: 1.6;
+    }
+  }
+  
+  strong {
+    color: #374151;
+    font-weight: 600;
+  }
+  
+  span {
+    color: #6b7280;
+  }
+}
